@@ -1,0 +1,16 @@
+{
+  "name": "ALLÔ PROXIMITÉ",
+  "short_name": "ALLÔ",
+  "description": "Tous les services près de chez vous, en quelques clics.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#123B70",
+  "theme_color": "#123B70",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
